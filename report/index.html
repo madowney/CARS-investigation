@@ -38,6 +38,11 @@ nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--deep);outline:n
 @media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
 .hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;align-items:stretch}
 .herol{display:flex;flex-direction:column}.herol .fig{flex:1}
+.bgnd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 40px;margin:8px 0 8px;padding-top:18px;border-top:2px solid var(--ink)}
+.bgnd p{font-size:16px}
+.chartintro{margin:22px 0 8px;padding-top:24px;border-top:1px solid var(--rule)}
+.chartintro h2{font-size:clamp(22px,2.4vw,28px)}
+@media(max-width:760px){.bgnd{grid-template-columns:minmax(0,1fr)}}
 .figs{display:grid;align-content:start;border-top:2px solid var(--ink)}
 .figs div{padding:12px 0;border-bottom:1px solid var(--rule)}
 .figs .num{font-size:clamp(26px,3vw,34px);font-weight:700;line-height:1.05;white-space:nowrap}
@@ -146,7 +151,23 @@ footer{font-size:14px;color:var(--mute)}
 <header class="band ice" id="top">
   <div class="wrap">
     <h1>California has spent about $76 million over ten years trying to replace its campaign finance website, and the new system still isn't live.</h1>
-    <p class="lede">Cal-Access is the state's campaign finance and lobbying disclosure system, launched in 2000. A 2016 law ordered a replacement by 2019. The first attempt was abandoned in 2021 after $39.4 million. The restart has a $92.35 million budget and is now due to go live on February 16, 2027. Counting both, about $132 million is committed.</p>
+    <div class="bgnd">
+      <div>
+        <h3>What Cal-Access is</h3>
+        <p>Every candidate, campaign committee and lobbyist in California has to report who gave them money and how they spent it. Since 2000, those reports have gone into Cal-Access, a Secretary of State website where anyone can look up who is funding a campaign. It takes about 100,000 filings in an election year from more than 190,000 committees, filers and lobbying organizations. <sup><a href="#src-23">23</a>, <a href="#src-7">7</a></sup></p>
+        <p>It is also old and fragile: early-2000s software written in 14 programming languages, which went down for about a month in 2011. <sup><a href="#src-5">5</a>, <a href="#src-7">7</a></sup></p>
+      </div>
+      <div>
+        <h3>What happened</h3>
+        <p>In 2016 the Legislature ordered a replacement by 2019. The state has now tried twice. The first attempt, from 2016 to 2021, was abandoned after $39.4 million with no working system. The second, built by the contractor CGI on MapLight's disclosure software, has a $92.35 million budget. It was due in November 2026 and is now set to go live on February 16, 2027. <sup><a href="#src-5">5</a>, <a href="#src-7">7</a>, <a href="#src-13">13</a></sup></p>
+        <p>This page lays out where the money went, what happened when, why the job has been so hard, and the fair case that some of the cost was unavoidable.</p>
+      </div>
+    </div>
+    <div class="chartintro">
+      <h2>Start with the whole decade of money in one picture</h2>
+      <p>Most coverage quotes one number at a time: $92 million here, $11 million there. This chart puts them together so you can see how they relate. Each step is the total committed by the end of that state budget year (July to June).</p>
+      <p>Three things to notice. The <b style="color:var(--hot)">pink</b> base is the first attempt: it stops growing in 2021 because the project was shut down, and that $39.4 million bought nothing the state could use. The <b style="color:var(--deep)">teal</b> steps stacked on top are the restart's money, added one budget year at a time. The ringed dot shows how much has actually been paid out: about $76 million, well below the top of the stack, because most of the restart's money is owed only when the system is finished.</p>
+    </div>
     <div class="hero">
       <div class="herol">
         <div class="fig" id="mass" style="min-height:380px" role="img" aria-label="Cumulative dollars committed to replacing Cal-Access, by fiscal year, 2016-17 to 2027-28"><svg></svg><div class="tip"></div></div>
